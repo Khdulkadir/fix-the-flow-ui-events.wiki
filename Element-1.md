@@ -13,46 +13,50 @@ De schets van de interactie en feedback/forward die ik de gebruiker wilt geven m
 
 CSS: 
 
-``.jump {`
-  `animation-name: jump;`
-  `animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);`
-  `animation-duration: 1.2s;`
-  `animation-iteration-count: 1;`
-`}`
+```
+.jump {
+  animation-name: jump;
+  animation-timing-function: cubic-bezier(0.28, 0.84, 0.42, 1);
+  animation-duration: 1.2s;
+  animation-iteration-count: 1;
+}
 
-`@keyframes jump {`
-  `0% {`
-    `transform: scale(1, 1) translateY(0);`
-  `}`
-  `10% {`
-    `transform: scale(1.1, 0.9) translateY(0);`
-  `}`
-  `30% {`
-    `transform: scale(0.9, 1.1) translateY(-5rem) rotate(10deg);`
-  `}`
-  `50% {`
-    `transform: scale(1.05, 0.95) translateY(0);`
-  `}`
-  `57% {`
-    `transform: scale(1, 1) translateY(-0.5rem) rotate(-2deg);`
-  `}`
-  `64% {`
-    `transform: scale(1, 1) translateY(0);`
-  `}`
-  `100% {`
-    `transform: scale(1, 1) translateY(0);`
-  `}`
-`}``
+@keyframes jump {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  10% {
+    transform: scale(1.1, 0.9) translateY(0);
+  }
+  30% {
+    transform: scale(0.9, 1.1) translateY(-5rem) rotate(10deg);
+  }
+  50% {
+    transform: scale(1.05, 0.95) translateY(0);
+  }
+  57% {
+    transform: scale(1, 1) translateY(-0.5rem) rotate(-2deg);
+  }
+  64% {
+    transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+```
 
 Javascript: 
-`let interaction1 = document.querySelector("a:nth-of-type(12)");
+```
+let interaction1 = document.querySelector("a:nth-of-type(12)");
 
 interaction1.addEventListener("click", jumpHandler);
 interaction1.addEventListener("animationend", jumpHandler);
 
 function jumpHandler() {
   interaction1.classList.toggle("jump");
-}`
+}
+```
 
 
 # Integreren
