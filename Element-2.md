@@ -1,6 +1,6 @@
 # Analyseren
 
-De interactie die ik wil maken bij het eerste element is een "Grow" interactie bij een Click event.
+De interactie die ik wil maken bij dit element is een "Grow" interactie bij een Click event.
 
 # Ontwerpen
 
