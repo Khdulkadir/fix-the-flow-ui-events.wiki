@@ -1,6 +1,6 @@
 # Analyseren
 
-De interactie die ik wil maken bij dit element is een "Grow" interactie bij een Mouse Enter event.
+De interactie die ik wil maken bij dit element is een "Grow" interactie bij een Mouse Leave event.
 
 # Ontwerpen
 
@@ -38,10 +38,10 @@ Javascript:
 ```
 let interaction8 = document.querySelector("a:nth-of-type(7)");
 
-interaction8.addEventListener("mouseenter", GrowHandler);
-interaction8.addEventListener("animationend", GrowHandler);
+interaction8.addEventListener("mouseleave", GrowHandlerLeave);
+interaction8.addEventListener("animationend", GrowHandlerLeave);
 
-function GrowHandler() {
+function GrowHandlerLeave() {
   interaction8.classList.toggle("grow");
 }
 
@@ -51,7 +51,7 @@ function GrowHandler() {
 # Integreren
 
 Ik heb de element online gezet op Github Pages.
-Ik ben begonnen met het implementeren van deze lay-out door eerst een schets te maken en te bedenken welke interacties ik wilde. Daarna heb ik met behulp van @keyframes in CSS de gewenste interacties uitgewerkt en deze gekoppeld aan JavaScript via de [addEventListener("mouseenter")]. Dit proces verliep meteen soepel.
+Ik ben begonnen met het implementeren van deze lay-out door eerst een schets te maken en te bedenken welke interacties ik wilde. Daarna heb ik met behulp van @keyframes in CSS de gewenste interacties uitgewerkt en deze gekoppeld aan JavaScript via de [addEventListener("mouseleave")]. Dit proces verliep meteen soepel.
 
 # Testen
 
