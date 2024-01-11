@@ -38,10 +38,10 @@ Javascript:
 ```
 let interaction10 = document.querySelector("a:nth-of-type(9)");
 
-interaction10.addEventListener("focus", GrowHandler);
-interaction10.addEventListener("animationend", GrowHandler);
+interaction10.addEventListener("focus", GrowHandlerFocus);
+interaction10.addEventListener("animationend", GrowHandlerFocus);
 
-function GrowHandler() {
+function GrowHandlerFocus() {
   interaction10.classList.toggle("grow");
 }
 
