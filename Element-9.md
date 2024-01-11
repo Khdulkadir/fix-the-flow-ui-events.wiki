@@ -1,6 +1,6 @@
 # Analyseren
 
-De interactie die ik wil maken bij dit element is een "Grow" interactie bij een Mouse Leave event.
+De interactie die ik wil maken bij dit element is een "Grow" interactie bij een Context Menu event.
 
 # Ontwerpen
 
@@ -38,10 +38,10 @@ Javascript:
 ```
 let interaction9 = document.querySelector("a:nth-of-type(8)");
 
-interaction9.addEventListener("mouseleave", GrowHandler);
-interaction9.addEventListener("animationend", GrowHandler);
+interaction9.addEventListener("contextmenu", GrowHandlerMenu);
+interaction9.addEventListener("animationend", GrowHandlerMenu);
 
-function GrowHandler() {
+function GrowHandlerMenu() {
   interaction9.classList.toggle("grow");
 }
 
@@ -51,7 +51,7 @@ function GrowHandler() {
 # Integreren
 
 Ik heb de element online gezet op Github Pages.
-Ik ben begonnen met het implementeren van deze lay-out door eerst een schets te maken en te bedenken welke interacties ik wilde. Daarna heb ik met behulp van @keyframes in CSS de gewenste interacties uitgewerkt en deze gekoppeld aan JavaScript via de [addEventListener("mouseleaev")]. Dit proces verliep meteen soepel.
+Ik ben begonnen met het implementeren van deze lay-out door eerst een schets te maken en te bedenken welke interacties ik wilde. Daarna heb ik met behulp van @keyframes in CSS de gewenste interacties uitgewerkt en deze gekoppeld aan JavaScript via de [addEventListener("contextmenu")]. Dit proces verliep meteen soepel.
 
 # Testen
 
